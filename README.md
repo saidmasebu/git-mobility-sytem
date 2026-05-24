@@ -1,0 +1,1 @@
+A Disability-Inclusive Mobility Needs Assessment and Transport Gap Reporting System is a system designed to identify, record, analyze, and report transportation challenges faced by people with disabilities so that transport services become more accessible and inclusive.
